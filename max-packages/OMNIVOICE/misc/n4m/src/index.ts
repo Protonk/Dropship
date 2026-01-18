@@ -5,7 +5,7 @@
  */
 const maxAPI = require("max-api");
 
-maxAPI.post("n4m starter loaded (TypeScript -> dist/index.js).", maxAPI.POST_LEVELS.INFO);
+maxAPI.post("n4m TS loaded (dist/index.js via index.js).", maxAPI.POST_LEVELS.INFO);
 
 // "ping ..." -> logs + outlets ["pong", ...args]
 maxAPI.addHandler("ping", (...args: any[]) => {

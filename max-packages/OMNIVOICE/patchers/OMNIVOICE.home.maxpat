@@ -22,8 +22,8 @@
       { "box": { "id": "obj-5", "maxclass": "message", "text": "script start", "patching_rect": [ 310.0, 120.0, 80.0, 22.0 ] } },
       { "box": { "id": "obj-6", "maxclass": "message", "text": "ping 1 2 3", "patching_rect": [ 400.0, 120.0, 90.0, 22.0 ] } },
 
-      { "box": { "id": "obj-7", "maxclass": "comment", "text": "Set the script path once (relative to the package): misc/n4m/dist/index.js", "patching_rect": [ 30.0, 165.0, 420.0, 20.0 ] } },
-      { "box": { "id": "obj-8", "maxclass": "message", "text": "script misc/n4m/dist/index.js", "patching_rect": [ 30.0, 190.0, 210.0, 22.0 ] } }
+      { "box": { "id": "obj-7", "maxclass": "comment", "text": "Set the script path once (relative to the package): misc/n4m/index.js", "patching_rect": [ 30.0, 165.0, 420.0, 20.0 ] } },
+      { "box": { "id": "obj-8", "maxclass": "message", "text": "script misc/n4m/index.js", "patching_rect": [ 30.0, 190.0, 210.0, 22.0 ] } }
     ],
     "lines": [
       { "patchline": { "source": [ "obj-3", 0 ], "destination": [ "obj-2", 0 ] } },
