@@ -1,0 +1,13 @@
+{
+  "name": "OMNIVOICE",
+  "displayname": "OMNIVOICE",
+  "version": "0.1.0",
+  "author": "",
+  "description": "Max 9 + Max for Live starter package with Node for Max + TypeScript.",
+  "tags": ["max", "maxforlive", "nodeformax", "typescript"],
+  "website": "",
+  "max_version_min": "9.1.2",
+  "max_version_max": "none",
+  "os": ["macintosh"],
+  "homepatcher": "OMNIVOICE.home.maxpat"
+}
